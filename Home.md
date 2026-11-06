@@ -12,16 +12,23 @@ refresh libs
 ```
 
 
-detection 
+first detection 
 
 ```
 .\awesome-dev.exe detect https://netflixtechblog.com   
 ```
 
-add new site or blog
+second add new site or blog
 
 ```
 .\awesome-dev.exe add auto https://proton.me/blog/ai-chatbot-survey
 ```
 
+problems 
 
+```
+PS C:\Users\USUARIO\Documents\4.low-level-codes\awesome-resources>    git checkout -- topics/ai-ml/sites.json
+PS C:\Users\USUARIO\Documents\4.low-level-codes\awesome-resources>    .\awesome-dev.exe build    
+```
+
+then first detection
